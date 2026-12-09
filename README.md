@@ -102,6 +102,15 @@ _Manage Engine Installer bin file in the default downloads folder_
 
 ![image](https://github.com/FRANCOJUMAH/Network-Monitoring/blob/e098ca3eae40178c40da057cd8218a225ac1db0a/imgs/dashboard.jpg)
 
+
+- Setting ManageEngine OpManager on your phone to monitor your infrastructure. 
+   - Scan the QR code as shown below then you will be directed to downlaod the app from playstore or appstore
+![image](https://github.com/FRANCOJUMAH/Network-Monitoring/blob/d9c552c9077f777a7aabecf7ed91c90ab5fd9547/imgs/op%20scan%20app.png)
+
+- From the app, you get a dashboard with a detailed view of Recent alarms, Quick actions, Infrastructure Snaphot, CPU & Memory Ulitization 
+![image](https://github.com/FRANCOJUMAH/Network-Monitoring/blob/d9c552c9077f777a7aabecf7ed91c90ab5fd9547/imgs/ManageEngine%20phone.png)
+
+
   _N/B - This is not the end. There are so many functionalities to unwind in this lab. 
   I hope this doc was instrumental and of help as you go on to set up your lab environment that would go along to help in learning and monitoring your network environments_
   
